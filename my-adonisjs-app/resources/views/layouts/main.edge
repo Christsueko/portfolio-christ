@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>
+      {{ await $slots.title() ?? 'Portfolio Christ Sueko' }}
+    </title>
+
+    <script src="https://cdn.tailwindcss.com">
+
+    </script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1d9bf0",
+              secondary: "#ff990b",
+              accent: "#22c55e"
+            }
+          }
+        }
+      };
+    </script>
+  </head>
+
+  <body class="bg-black text-white font-sans">
+
+    <!-- Navbar -->
+    <nav class="flex justify-between items-center px-6 py-4 border-b border-gray-700">
+      <h1 class="text-xl font-bold">
+        <a href="/accueil" class="hover:text-primary transition">Accueil</a>
+      </h1>
+
+      <ul class="flex gap-6">
+        <li>
+          <a href="/cv" class="hover:text-primary transition">CV</a>
+        </li>
+        <li>
+          <a href="/projets" class="hover:text-primary transition">Projets</a>
+        </li>
+        <li>
+          <a href="/contact" class="hover:text-primary transition">Contact</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Contenu principal -->
+    <main class="min-h-screen">
+      {{{ await $slots.content() }}}
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-8 mt-12 border-t border-gray-700">
+      <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+        <div>
+          <b>Téléphone</b>
+          <p>
+            <a href="tel:+243992843123" class="hover:text-primary">
+              +243 992843123
+            </a>
+          </p>
+        </div>
+
+        <div>
+          <b>E-mail</b>
+          <p>
+            <a href="mailto:christsueko1@gmail.com" class="hover:text-primary">
+              christsueko1
+              @gmail.com
+            </a>
+          </p>
+        </div>
+
+        <div>
+          <b>Suivez-moi</b>
+          <p class="flex gap-3 text-xl mt-2">
+            <i class='bx bxl-facebook'></i>
+            <i class='bx bxl-instagram'></i>
+            <i class='bx bxl-twitter'></i>
+            <i class='bx bxl-whatsapp'></i>
+          </p>
+        </div>
+
+        <div>
+          &copy; 2026 Christ Sueko
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>

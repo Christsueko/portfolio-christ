@@ -1,0 +1,221 @@
+@component('layouts/main')
+
+  @slot('title')
+    Curriculum Vitae
+  @endslot
+  
+  @slot('content')
+    <section class="max-w-5xl mx-auto px-6 py-16 space-y-16">
+
+      <!-- Titre -->
+      <header>
+        <h1 class="text-3xl font-bold mb-2">
+          Curriculum Vitae
+        </h1>
+        <p class="text-gray-400">
+          Parcours professionnel et académique
+        </p>
+      </header>
+
+      <!-- Expérience professionnelle -->
+      <section class="space-y-8">
+        <h2 class="text-2xl font-semibold">
+          Expérience professionnelle
+        </h2>
+
+        <!-- Poste 1 -->
+        <div class="space-y-3">
+          <div class="flex flex-col md:flex-row md:justify-between gap-2">
+            <div>
+              <h3 class="font-bold">
+                Opérateur des saisies
+              </h3>
+              <p class="text-gray-400">
+                Business house service/Kinshasa - ngaliema
+              </p>
+            </div>
+            <span class="text-gray-300">
+              Oct 2021 - Nov 2024
+            </span>
+          </div>
+
+          <ul class="list-disc ml-6 text-gray-400 space-y-1">
+            <li>
+              Saisi des fiches d'enregistrement
+            </li>
+          </ul>
+        </div>
+
+        <!-- Poste 2 -->
+        <div class="space-y-3">
+          <div class="flex flex-col md:flex-row md:justify-between gap-2">
+            <div>
+              <h3 class="font-bold">
+                Formateur en bureautique
+              </h3>
+              <p class="text-gray-400">
+                Centre de formation TOUVIDI/Kinshasa - n'djili
+              </p>
+            </div>
+            <span class="text-gray-300">
+              avr 2018 – Juil 2019
+            </span>
+          </div>
+
+          <section class="space-y-4">
+            <h2 class="text-2xl font-semibold">
+              Projet académique
+            </h2>
+
+            <p class="text-gray-400">
+              Projet sur le clone X (twitter)
+            </p>
+
+            <ul class="list-disc ml-6 text-gray-400 space-y-1">
+              <li>
+                Publication des tweets
+              </li>
+              <li>
+                Gestion des commentaires et des j'aimes
+              </li>
+              <li>
+                Connexion et déconnexion
+              </li>
+              <li>
+                Possibilité d'ajouté l'IA et de suivre des personnes sur le réseau
+              </li>
+              <li>
+                Modification de profil
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Formation -->
+        <section class="space-y-4">
+          <h2 class="text-2xl font-semibold">
+            Diplômes et Formations
+          </h2>
+
+          <p class="text-gray-400 font-medium">
+            Développement web et web mobile - Kadea Academy Kinshasa (2025–2025)
+          </p>
+
+          <p class="text-gray-400 font-medium">
+            Diplôme d'Etat de mathématique physique - Institut Lemfu 3 Kinshasa (2016 - 2017)
+          </p>
+
+        </section>
+
+        <!-- Compétences -->
+        <section class="space-y-4">
+          <h2 class="text-2xl font-semibold">
+            Compétences et maitrise
+          </h2>
+
+          <ul class="list-disc ml-6 text-gray-400 space-y-1">
+            <li>
+              Maitrise de Node.js
+            </li>
+            <li>
+              Maitrise en JavaScript
+            </li>
+            <li>
+              Bureautique et Géstion
+            </li>
+          </ul>
+        </section>
+
+        <!-- Langues -->
+        <section class="space-y-4">
+          <h2 class="text-2xl font-semibold">
+            Langues
+          </h2>
+
+          <ul class="list-disc ml-6 text-gray-400 space-y-1">
+            <li>
+              Français : Niveau intermediaire avancer
+            </li>
+            <li>
+              Anglais : Niveau élémentaire
+            </li>
+          </ul>
+        </section>
+
+        <section class="space-y-4">
+          <h2 class="text-2xl font-semibold">
+            Softkills
+          </h2>
+
+          <h3 class="list-disc ml-6 text-gray-400 space-y-1">
+            <p>
+              Ponctualité
+            </p>
+            <p>
+              Autonomie
+            </p>
+            <p>
+              Travail en équipe
+            </p>
+          </h3>
+        </section>
+        <section class="space-y-4">
+          <h2 class="text-2xl font-semibold">
+            Informatique
+          </h2>
+
+          <h3 class="list-disc ml-6 text-gray-400 space-y-1">
+            <p>
+              Programation
+            </p>
+            <ul class="list-disc ml-6 text-gray-400 space-y-1">
+              <li>
+                Html
+              </li>
+              <li>
+                CSS
+              </li>
+              <li>
+                JavaScript
+              </li>
+              <li>
+                Node.js
+              </li>
+              <li>
+                Adonis.js
+              </li>
+            </ul>
+            <p>
+              Bureautique et Gestion
+            </p>
+            <ul class="list-disc ml-6 text-gray-400 space-y-1">
+              <li>
+                Word
+              </li>
+              <li>
+                Excel
+              </li>
+              <li>
+                Powerpoint
+              </li>
+            </ul>
+          </h3>
+        </section>
+        <section class="space-y-4">
+          <h2 class="text-2xl font-semibold">
+            Références
+            <h3 class="list-disc ml-6 text-gray-400 space-y-1">
+              Michel Buhendwa
+              <p>
+                Coach Full-Stack, Kadea aademy <br />
+                michel
+                @kadea.com
+              </p>
+            </h3>
+          </h2>
+        </section>
+
+      </section>
+    @endslot
+    
+  @endcomponent

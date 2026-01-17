@@ -1,0 +1,48 @@
+@component('layouts/main')
+
+  @slot('title')
+    Accueil
+  @endslot
+  
+  @slot('content')
+    <section class="max-w-6xl mx-auto px-6 py-16 flex flex-col md:flex-row items-center gap-12">
+      <img
+        src="/images/christ.jpg"
+        alt="Photo de Christ Sueko"
+        class="w-64 h-64 rounded-full object-cover border-4 border-primary"
+      />
+
+      <div>
+        <h1 class="text-4xl font-bold mb-4">
+          Salut 👋
+        </h1>
+
+        <h2 class="text-xl text-gray-300 mb-4">
+          À propos de moi
+        </h2>
+
+        <p class="text-gray-400 leading-relaxed max-w-xl">
+          Je suis
+          <span class="font-semibold text-white">Christ Sueko</span>,
+          développeur web passionné, spécialisé dans la création
+          d’expériences numériques modernes et performantes.
+        </p>
+
+        <div class="flex flex-wrap gap-4 mt-6">
+          <a href="/cv" class="px-6 py-2 rounded-full bg-red-600 hover:bg-red-700 transition">
+            CV
+          </a>
+
+          <a href="/projet" class="px-6 py-2 rounded-full bg-yellow-600 hover:bg-yellow-700 transition">
+            Projet
+          </a>
+
+          <a href="/contact" class="px-6 py-2 rounded-full bg-blue-600 hover:bg-blue-700 transition">
+            Contact
+          </a>
+        </div>
+      </div>
+    </section>
+  @endslot
+  
+@endcomponent
