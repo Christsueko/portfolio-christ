@@ -11,15 +11,27 @@
         Contactez-moi
       </h1>
 
-      <form action="#" method="POST" class="space-y-6 bg-gray-800 p-6 rounded-lg">
+      @if(flashMessages.has('success'))
+        <div class="bg-green-600 text-white p-4 rounded mb-4">
+          {{ flashMessages.get('success') }}
+        </div>
+      @endif
+      
+      @if(flashMessages.has('error'))
+        <div class="bg-red-600 text-white p-4 rounded mb-4">
+          {{ flashMessages.get('error') }}
+        </div>
+      @endif
+      
+      <form action="{{ route('contact.send') }}" method="POST" class="space-y-6 bg-gray-800 p-6 rounded-lg">
         {{ csrfField() }}
         <div class="grid md:grid-cols-2 gap-4">
           <div>
             <label for="first_name" class="block mb-2">Prénom</label>
             <input
               type="text"
-              id="first_name"
-              name="first_name"
+              id="firstName"
+              name="firstName"
               class="w-full p-2 rounded bg-gray-700 text-white"
               required
             />
@@ -28,8 +40,8 @@
             <label for="last_name" class="block mb-2">Nom</label>
             <input
               type="text"
-              id="last_name"
-              name="last_name"
+              id="lastName"
+              name="lastName"
               class="w-full p-2 rounded bg-gray-700 text-white"
               required
             />
@@ -54,7 +66,7 @@
 
         <div>
           <label for="message" class="block mb-2">Message</label>
-          <textarea id="message" name="message" rows="5" class="w-full p-2 rounded bg-gray-700 text-white" required></textarea>
+          <textarea id="message" name="message" rows="7" class="w-full p-2 rounded bg-gray-700 text-white" required></textarea>
         </div>
 
         <div class="flex gap-4">

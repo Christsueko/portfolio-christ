@@ -1,0 +1,351 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+nav {
+    position: absolute;
+    width: 100%;
+    height: 60px;
+    line-height: 60px;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 20px;
+    padding-right: 20px;
+    top: 0;
+}
+
+nav .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav .links a {
+    padding: 10px;
+}
+
+nav .links button {
+    border-radius: 20px;
+    color: rgb(0, 0, 0);
+    background-color: white;
+    border: none;
+    padding: 7px;
+    width: 90px;
+    text-transform: uppercase;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.app {
+    background-image: url('1.jpg');
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+    top: 0;
+}
+
+.app .text {
+    text-align: center;
+    padding-top: 170px;
+    color: white;
+}
+
+.parent {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.parent div {
+    width: 50%;
+    height: 450px;
+}
+
+.parent .one {
+    background-image: url('2.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.parent .two {
+    background-image: url('3.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.parent div:nth-child(1) {
+    background: white;
+    padding: 100px;
+}
+
+.parent div:nth-child(1) h2 {
+    margin-bottom: 30px;
+}
+
+.parent div:nth-child(1) p {
+    margin-bottom: 100px;
+}
+
+.parent div:nth-child(1) h4 {
+    text-decoration: underline;
+    text-decoration-color: yellow;
+    margin-bottom: 100px;
+}
+
+.parent div:nth-child(4) {
+    background: white;
+    padding: 100px;
+}
+
+.parent div:nth-child(4) h2 {
+    margin-bottom: 30px;
+}
+
+.parent div:nth-child(4) p {
+    margin-bottom: 100px;
+}
+
+.parent div:nth-child(4) h4 {
+    text-decoration: underline;
+    text-decoration-color: rgb(134, 71, 70);
+    margin-bottom: 100px;
+}
+
+.parent div:nth-child(5) {
+    background: white;
+    padding: 100px;
+    text-align: center;
+    background-image: url('4.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.parent div:nth-child(5) h3 {
+    margin-bottom: 30px;
+    margin-top: 170px;
+    font-size: 30px;
+}
+
+.parent div:nth-child(5) p {
+    margin-bottom: 100px;
+    font-size: 17px;
+}
+
+.parent div:nth-child(5) h4 {
+    text-decoration: underline;
+    text-decoration-color: rgb(134, 71, 70);
+    margin-bottom: 100px;
+
+}
+
+.parent div:nth-child(6) {
+    background: white;
+    padding: 100px;
+    text-align: center;
+    background-image: url('5.jpg');
+    background-size: cover;
+    background-position: center;
+    justify-content: center;
+}
+
+.parent div:nth-child(6) h3 {
+    margin-bottom: 30px;
+    margin-top: 170px;
+    font-size: 30px;
+}
+
+.parent div:nth-child(6) p {
+    margin-bottom: 100px;
+    font-size: 17px;
+}
+
+.parent div:nth-child(6) h4 {
+    text-decoration: underline;
+    text-decoration-color: rgb(134, 71, 70);
+    margin-bottom: 100px;
+}
+
+
+.testimonial {
+    padding: 38px;
+}
+
+.testimonial h2 {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.testimonial .clients {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px;
+    gap: 30px;
+}
+
+.testimonial .clients .client {
+    text-align: center;
+    padding: 5px;
+}
+
+.testimonial .clients .client img {
+    border-radius: 900px;
+    margin-bottom: 40px;
+    height: 100px;
+}
+
+.testimonial .clients .client p {
+    margin-bottom: 70px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.testimonial .clients .client h3 {
+    margin-bottom: 10px;
+}
+
+.testimonial .clients .client span {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.images {
+    display: flex;
+    width: 100%;
+}
+
+.images img {
+    max-width: calc(100%/4);
+}
+
+footer {
+    background: #35ecac;
+    text-align: center;
+    padding: 10px;
+}
+
+footer h3 {
+    color: #07a26c;
+    margin-top: 30px;
+    font-size: 35px;
+    margin-bottom: 35px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+footer .lien a {
+    padding: 20px;
+    color: #07a26c;
+    font-size: 18px;
+    transition: color 2s;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+footer .lien a:hover {
+    color: #eff2f1;
+}
+
+footer .icones {
+    padding: 20px;
+    display: flex;
+    margin-bottom: 60px;
+    justify-content: center;
+    gap: 10px;
+}
+
+footer .icones div {
+    background: #eff2f1;
+    height: 70px;
+    width: 70px;
+    text-align: center;
+    border-radius: 200px;
+}
+
+footer p a {
+    margin-bottom: 30px;
+    color: #2c2ca1;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+@media screen and (min-width: 325px) and (max-width: 956px) {
+    .parent {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .parent div {
+        width: 100%;
+        height: 450px;
+    }
+
+    .testimonial .clients {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 10px;
+        gap: 30px
+    }
+
+    .parent div:nth-child(6) {
+        background: white;
+        padding: 100px;
+        text-align: center;
+        background-image: url('5.jpg');
+        background-size: cover;
+
+    }
+
+    .parent div:nth-child(6) h3 {
+        margin-bottom: 30px;
+        margin-top: 180px;
+        font-size: 30px;
+    }
+
+    .parent div:nth-child(6) p {
+        margin-bottom: 100px;
+        font-size: 17px;
+    }
+
+    .parent div:nth-child(6) h4 {
+        text-decoration: underline;
+        text-decoration-color: rgb(134, 71, 70);
+        margin-bottom: 100px;
+    }
+
+    nav .links {
+        padding: 5px;
+    }
+
+    nav {
+        padding-left: 10px;
+        padding-right: 10px;
+        flex-direction: row;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    nav .logo {
+        font-size: 20px;
+    }
+
+    nav .lonks button {
+        display: flex;
+        flex-direction: row;
+        position: absolute;
+        width: 45%;
+    }
+
+    nav .links a {
+        padding: 5px;
+    }
+}

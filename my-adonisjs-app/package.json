@@ -60,6 +60,8 @@
     "@adonisjs/vite": "^4.0.0",
     "@vinejs/vine": "^3.0.1",
     "edge.js": "^6.2.1",
+    "mailtrap": "^4.4.0",
+    "nodemailer": "^7.0.12",
     "reflect-metadata": "^0.2.2"
   },
   "hotHook": {
